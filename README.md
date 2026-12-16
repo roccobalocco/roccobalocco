@@ -15,7 +15,7 @@ Full-stack developer based in Lecco, Italy, with about three and a half years of
 - Software Developer at [Softeam SpA](https://github.com/Softeam-SpA)
 - MSc in Computer Science, University of Milan. Thesis on multi-source AI orchestration
 - Working across the stack: SQL Server and .NET on the back end, Angular on the front end, Three.js for 3D in the browser
-- Open-source contributor to [NG-ZORRO](https://github.com/NG-ZORRO/ng-zorro-antd), with two pull requests so far
+- Trying to be an ppen-source contributor, starting with [NG-ZORRO](https://github.com/NG-ZORRO/ng-zorro-antd), with two pull requests so far
 
 ## What I work on
 
@@ -35,10 +35,6 @@ Post-sales software for industrial machine manufacturers and their customers. It
 Generative-AI assistant for after-sales, technical training and document management in industrial companies. It answers natural-language questions by querying company databases and documents, and shows the sources behind each answer ranked by relevance. It can run as a standalone web app or inside the Softeam suite, including on-premise. SofIA is also the subject of my master's thesis.
 
 [All Softeam products](https://www.softeam.it/prodotti/) · [Softeam on GitHub](https://github.com/Softeam-SpA)
-
-## Open source
-
-I contribute to **[NG-ZORRO](https://github.com/NG-ZORRO/ng-zorro-antd)**, the Angular implementation of Ant Design, which I use daily at work. Two pull requests submitted so far.
 
 ## Stack
 
