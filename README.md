@@ -1,84 +1,59 @@
-
-<h1 align="center"><b>Hi , I'm Pietro Masolini </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=900&height=100&lines=The+strength+of+the+chain+is+in+the+weakest+link;++;Computer+Science+addicted;++;FullStack+Developer+.NET+and+Angular"></a>
+  <img src="assets/banner.svg" alt="Pietro Masolini — Full-Stack Developer" width="100%" />
 </p>
 
-<br>
-	
-## **About me**
-
-- Currently a Developer for Softeam SpA (Lecco, Italy)
-- Master's degree in Computer Science
-
-
-<br><br>
-
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="25"><b> Skills</b>
-<br>
-
 <p align="center">
-
-- **Languages**:
-    
-    ![Python](https://img.shields.io/badge/Python%20-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)
-    ![TypeScript](https://img.shields.io/badge/TypeScript%20-%2314354C.svg?style=for-the-badge&logo=typescript&logoColor=white)
-    ![JavaScript](https://img.shields.io/badge/JavaScript%20-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-    ![C#](https://img.shields.io/badge/C%23%20-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
-    
-<br>
-
-- **DBs**:
- 
-    ![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server%20-%23CC2927.svg?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-    ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-    ![Neo4J](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
-
-<br>
-
-- **Frameworks, Platforms &co**:
- 
-    ![Angular](https://img.shields.io/badge/Angular%20-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
-    ![.NET Core](https://img.shields.io/badge/.NET%20Core%20-%235C2D91.svg?style=for-the-badge&logo=.net&logoColor=white)
-    ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-    ![Nginx](https://img.shields.io/badge/nginx-%23117AC9.svg?style=for-the-badge&logo=nginx&logoColor=white)
-    ![docker](https://img.shields.io/badge/docker-%23117AC9.svg?style=for-the-badge&logo=docker&logoColor=white)
+  <a href="https://www.linkedin.com/in/pietro-masolini-99b7b318a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/Softeam-SpA"><img src="https://img.shields.io/badge/Softeam%20SpA-0B1A29?style=for-the-badge&logo=github&logoColor=22d3ee" alt="Softeam SpA" /></a>
+  <a href="https://www.instagram.com/pietromasolini_1ne/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
+## About
 
-<br>
-<br>
+Full-stack developer based in Lecco, Italy, with about three and a half years of experience building enterprise software.
 
-## <b> Let's Connect..!</b><img src="https://github.com/0xAbdulKhalid/0xAbdulKhalid/raw/main/assets/mdImages/handshake.gif" width ="80">
-<br>
-<div align='left'>
+- Software Developer at [Softeam SpA](https://github.com/Softeam-SpA)
+- MSc in Computer Science, University of Milan. Thesis on multi-source AI orchestration
+- Working across the stack: SQL Server and .NET on the back end, Angular on the front end, Three.js for 3D in the browser
+- Open-source contributor to [NG-ZORRO](https://github.com/NG-ZORRO/ng-zorro-antd), with two pull requests so far
 
-<ul>
+## What I work on
 
-<li>
-<a href="https://www.linkedin.com/in/pietro-m-99b7b318a/" target="_blank">
-<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" style="margin-bottom: 5px;" />
-</a>
-</li>
+I work on Softeam's after-sales and AI products.
 
-<li>
-<a href="https://www.instagram.com/pietromasolini_1ne/" target="_blank">
-<img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" style="margin-bottom: 5px;" />
-</a>
-</li>
-	
-<br>
-	
-</ul>
-</div>
+### [Laryon Hub](https://www.softeam.it/en/products/laryon-hub/)
 
+Post-sales software for industrial machine manufacturers and their customers. It brings service, spare parts, documentation and machine data into a single platform, for both connected and non-connected machines.
 
----
+- **IoT platform:** collects real-time machine data and feeds it into company systems
+- **Fast Ticket:** automated service requests that send support teams the data they need to intervene
+- **Documentation and work instructions:** interactive guides available to operators during production
+- **Spare parts portal:** centralized catalogs, orders and part availability, including an interactive 3D viewer built with Three.js
 
-<br>
+### [SofIA](https://www.softeam.it/en/products/sofia/)
 
-Credit: 
-<ul>
-	<li><a href="https://github.com/Ileriayo/markdown-badges#markdown-badges" target="_blank">[Ileriayo]</a></li>
-</ul>
+Generative-AI assistant for after-sales, technical training and document management in industrial companies. It answers natural-language questions by querying company databases and documents, and shows the sources behind each answer ranked by relevance. It can run as a standalone web app or inside the Softeam suite, including on-premise. SofIA is also the subject of my master's thesis.
+
+[All Softeam products](https://www.softeam.it/prodotti/) · [Softeam on GitHub](https://github.com/Softeam-SpA)
+
+## Open source
+
+I contribute to **[NG-ZORRO](https://github.com/NG-ZORRO/ng-zorro-antd)**, the Angular implementation of Ant Design, which I use daily at work. Two pull requests submitted so far.
+
+## Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,angular,tailwind,threejs,python,docker,nginx&perline=9" alt="Main stack" />
+</p>
+
+- **Back end:** C#, .NET, Entity Framework Core, SQL Server
+- **Front end:** TypeScript, Angular (signals), Ng-Zorro, PrimeNG, Tailwind CSS
+- **3D:** Three.js
+- **Infrastructure:** Docker, Nginx
+- **Also worked with:** Python, Node.js, MongoDB, Neo4j
+
+## Contact
+
+LinkedIn is the best way to reach me: [pietro-masolini](https://www.linkedin.com/in/pietro-masolini-99b7b318a).
+
+> The strength of the chain is in the weakest link.
